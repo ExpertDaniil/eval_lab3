@@ -1,0 +1,9 @@
+{
+  "population_size": 48,
+  "generations": 30,
+  "crossover_probability": 0.9,
+  "mutation_probability": 0.2,
+  "first_seed": 0,
+  "runs": 20,
+  "weight_divisions": 3
+}
